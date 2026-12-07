@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3895-count-digit-appearances](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3895-count-digit-appearances) |
+| [3945-digit-frequency-score](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3945-digit-frequency-score) |
 ## Quicksort
 |  |
 | ------- |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3005-count-elements-with-maximum-frequency](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3668-restore-finishing-order](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3668-restore-finishing-order) |
+| [3945-digit-frequency-score](https://github.com/vedantkarlekar91-hue/DSA-Leetcode/tree/master/3945-digit-frequency-score) |
 ## Greedy
 |  |
 | ------- |
